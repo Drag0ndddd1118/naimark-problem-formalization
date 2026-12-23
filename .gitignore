@@ -1,0 +1,6 @@
+.lake/
+.colab_sessions.json*
+*.pdf
+*.aux
+*.log
+*.out
